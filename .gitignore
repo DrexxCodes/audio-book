@@ -1,0 +1,12 @@
+# ignore all output files and folders
+output/*
+
+# ignore all log files
+*.log
+
+# ignore pycache
+__pycache__/*
+
+# ignore virtual environment folders
+venv/
+audiobook_env/*
